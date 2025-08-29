@@ -1,9 +1,9 @@
 import {BrowserRouter,Routes,Route} from 'react-router-dom'
-import Nav from './components/Nav'
-import Error from './routes/Error'
-import Home from './routes/Home'
-import Cliente from './routes/Cliente'
-import Footer from './components/Footer'
+import Nav from '../src/assets/components/Nav'
+import Error from '../src/assets/routes/Error'
+import Home from '../src/assets/routes/Home'
+import Cliente from '../src/assets/routes/Cliente'
+import Footer from '../src/assets/components/Footer'
 
 function App() {
 

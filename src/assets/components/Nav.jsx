@@ -1,10 +1,11 @@
 import {Link} from 'react-router-dom'
+import Logo from '../imagem.jpg'
 
 const Nav = () => {
   return (
-    <header>
-      <nav>
-        <img src="" alt="logo"/>
+    <header className="bg-gray-800 text-white p-4 shadow-md">
+      <nav className="container mx-auto flex justify-between items-center">
+        <img src={Logo} alt="logo" className="h-10 w-auto"/>
         <ul>
           <li>
             <Link to="/" >Home</Link>
