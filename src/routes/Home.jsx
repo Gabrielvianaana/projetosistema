@@ -1,4 +1,4 @@
-import imagem from '../assets/imagem.png'
+import imagem from '../assets/imagem.jpg'
 
 const Home = () => {
   return (
